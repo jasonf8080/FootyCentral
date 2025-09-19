@@ -1,0 +1,13 @@
+interface StatOptionProps {
+    name: string,
+    value: string,
+    setActiveStat: (value: string) => void;
+}
+
+const StatOption = ({name, value, setActiveStat} : StatOptionProps) => {
+  return (
+    <option className='capitalize bg-white' value={value} onClick={() =>setActiveStat(value)}>{name}</option>
+  )
+}
+
+export default StatOption
